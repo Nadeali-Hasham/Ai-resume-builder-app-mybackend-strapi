@@ -1,0 +1,117 @@
+{
+  "kind": "collectionType",
+  "collectionName": "user_resumes",
+  "info": {
+    "singularName": "user-resume",
+    "pluralName": "user-resumes",
+    "displayName": "User Resume"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "resumeId": {
+      "type": "string"
+    },
+    "shareToken": {
+      "type": "string",
+      "unique": true
+    },
+    "clerkUserId": {
+      "type": "string"
+    },
+    "userEmail": {
+      "type": "email"
+    },
+    "userName": {
+      "type": "string"
+    },
+    "firstName": {
+      "type": "string"
+    },
+    "lastName": {
+      "type": "string"
+    },
+    "jobTitle": {
+      "type": "string"
+    },
+    "address": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "email": {
+      "type": "email"
+    },
+    "linkedin": {
+      "type": "string"
+    },
+    "github": {
+      "type": "string"
+    },
+    "portfolio": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "text"
+    },
+    "themeColor": {
+      "type": "string",
+      "default": "#0f766e"
+    },
+    "template": {
+      "type": "enumeration",
+      "enum": [
+        "classic",
+        "modern",
+        "ats",
+        "elegant",
+        "compact",
+        "executive",
+        "minimal",
+        "sidebar"
+      ],
+      "default": "classic"
+    },
+    "aiEnabled": {
+      "type": "boolean",
+      "default": false
+    },
+    "Experience": {
+      "type": "component",
+      "component": "experience.experience",
+      "repeatable": true
+    },
+    "Education": {
+      "type": "component",
+      "component": "education.education",
+      "repeatable": true
+    },
+    "skills": {
+      "type": "component",
+      "component": "skills.skills",
+      "repeatable": true
+    },
+    "projects": {
+      "type": "component",
+      "component": "projects.project",
+      "repeatable": true
+    },
+    "certifications": {
+      "type": "component",
+      "component": "certifications.certification",
+      "repeatable": true
+    },
+    "languages": {
+      "type": "component",
+      "component": "languages.language",
+      "repeatable": true
+    }
+  }
+}
